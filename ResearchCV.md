@@ -1,5 +1,5 @@
 # Mason Maron
-Master's Student, University of Illinois Urbana-Champaign\
+PhD's Student, University of Illinois Urbana-Champaign\
 [*mwmaron2@illinois.edu*](mailto:mwmaron2@illinois.edu)
 
 ## Education
