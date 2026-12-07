@@ -108,7 +108,7 @@ School for Field Studies Chile, Puerto Natales, Magallanes, Chile.
 Organization and Movement in Nocturnal Migration. American Ornithological Society
 Conference, Amherst, Massachusetts.
 
-**2026** Dhruv, T., __Maron, M. W.__, Corcoran, A., and Van Doren, B. M. 
+**2026** Tomar, D., __Maron, M. W.__, Corcoran, A., and Van Doren, B. M. 
 Three-dimensional thermal video tracking reveals light-induced behavioral
 disruptions in nocturnal migrants. American Ornithological Society Conference, 
 Amherst, Massachusetts.
@@ -154,7 +154,7 @@ wildlife, *King 5 News Seattle*
 ### Authored Articles
 
 **2026** What's New with North American Birds, *North American*
-*Birds (American Birding Association)*
+*Birds (American Birding Association; 2 articles)*
 
 **2024** A Bug’s Life Under Rough-legged Hawk Feathers, *Washington*
 *Ornithological Society Newsletter Issue 203*
