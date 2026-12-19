@@ -156,6 +156,8 @@ wildlife, *King 5 News Seattle*
 **2026** What's New with North American Birds, *North American*
 *Birds (American Birding Association; 2 articles)*
 
+**2026** Channel-billed Cuckoo at Tiritiri Matangi. *Birds New Zealand 50:11*
+
 **2024** A Bug’s Life Under Rough-legged Hawk Feathers, *Washington*
 *Ornithological Society Newsletter Issue 203*
 
