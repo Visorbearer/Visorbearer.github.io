@@ -46,6 +46,12 @@ Differential Effects of Chewing Lice on Body Condition Across Host Age
 and Sex in Rough-legged Hawks (*Buteo lagopus*). Journal of Wildlife
 Diseases 60(4): 991-995. DOI: [10.7589/JWD-D-24-00013](https://doi.org/10.7589/JWD-D-24-00013)
 
+
+### Reviewed for:
+*Journal of Ornithology*
+
+*Journal of Open Source Software (JOSS)*
+
 ## Grants and Awards
 
 ---
